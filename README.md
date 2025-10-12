@@ -1,33 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Coca-Cola Collectors Argentina 🥤
 
-## Getting Started
+## Descripción
 
-First, run the development server:
+Sitio web de la comunidad de coleccionistas de Coca-Cola en Argentina. Una plataforma para conectar entusiastas, mostrar colecciones únicas y facilitar el intercambio/venta de piezas de colección.
+
+Inspirado en [cocacolaclub.org](https://www.cocacolaclub.org) y basado en la comunidad de [@argentina_collectors](https://www.instagram.com/argentina_collectors/?hl=es).
+
+## Características
+
+### 🏠 Página Principal
+- Hero section con llamados a la acción
+- Secciones destacadas (Coleccionistas, Colecciones, Marketplace)
+- Estadísticas de la comunidad
+- Diseño responsive con tema Coca-Cola
+
+### 👥 Directorio de Coleccionistas
+- Perfiles de coleccionistas de todo el país
+- Información de contacto y especialidades
+- Ubicación por provincia
+- Enlaces directos a WhatsApp, Instagram y email
+
+### 🥤 Galería de Colecciones  
+- Showcase de colecciones destacadas
+- Filtrado por categorías (Botellas, Latas, Carteles, etc.)
+- Descripción detallada de cada colección
+- Información del período y piezas destacadas
+
+### 🛍️ Marketplace
+- Items en venta e intercambio
+- Filtros por categoría, condición y tipo de transacción
+- Información de precios y contacto directo
+- Sistema de rareza de piezas
+
+### 📞 Página de Contacto
+- Formulario para nuevos coleccionistas
+- FAQ sobre la comunidad
+- Información de redes sociales
+
+## Tecnologías Utilizadas
+
+- **Next.js 15** - Framework de React con App Router
+- **TypeScript** - Tipado estático
+- **Tailwind CSS** - Estilos utilitarios
+- **ESLint** - Linting de código
+
+## Instalación y Desarrollo
 
 ```bash
+# Clonar el repositorio
+git clone [url-del-repo]
+
+# Instalar dependencias
+npm install
+
+# Ejecutar en modo desarrollo
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Compilar para producción
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+La aplicación estará disponible en [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Estructura del Proyecto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/                    # App Router pages
+│   ├── coleccionistas/     # Directorio de coleccionistas
+│   ├── colecciones/        # Galería de colecciones
+│   ├── marketplace/        # Marketplace de compra/venta
+│   ├── contacto/           # Página de contacto
+│   └── layout.tsx          # Layout principal
+├── components/             # Componentes reutilizables
+│   ├── Header.tsx          # Navegación principal
+│   └── Footer.tsx          # Pie de página
+└── data/                   # Datos estáticos
+    ├── collectors.ts       # Información de coleccionistas
+    ├── collections.ts      # Datos de colecciones
+    └── marketplace.ts      # Items del marketplace
+```
 
-## Learn More
+## Datos de Ejemplo
 
-To learn more about Next.js, take a look at the following resources:
+El sitio incluye datos de ejemplo de:
+- **6 coleccionistas** de diferentes provincias argentinas
+- **7 colecciones** categorizadas (carteles, botellas, latas, etc.)
+- **8 items** del marketplace con diferentes tipos de transacción
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contribuir
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Para agregar tu perfil o colección:
+1. Contacta a través del formulario del sitio
+2. Envía información y fotos de tu colección
+3. Proporciona datos de contacto
+
+## Disclaimer
+
+Esta es una página no oficial de fans y coleccionistas. Coca-Cola® es una marca registrada de The Coca-Cola Company.
 
 ## Deploy on Vercel
 
