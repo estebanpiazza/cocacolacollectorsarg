@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Coca-Cola Collectors Argentina - Comunidad de Coleccionistas",
+  title: "Coleccionistas de Coca-Cola de Argentina - Comunidad de Coleccionistas",
   description: "La comunidad de coleccionistas de Coca-Cola más grande de Argentina. Descubre colecciones únicas, conecta con otros coleccionistas y encuentra piezas exclusivas.",
 };
 

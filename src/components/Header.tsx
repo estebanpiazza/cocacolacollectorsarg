@@ -21,7 +21,7 @@ export default function Header() {
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
               <div className="text-2xl font-bold text-white">
-                🥤 Coca-Cola Collectors Argentina
+                🥤 Coleccionistas de Coca-Cola de Argentina
               </div>
             </Link>
           </div>

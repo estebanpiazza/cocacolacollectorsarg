@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-2">
-            <h3 className="text-lg font-semibold mb-4">Coca-Cola Collectors Argentina</h3>
+            <h3 className="text-lg font-semibold mb-4">Coleccionistas de Coca-Cola de Argentina</h3>
             <p className="text-gray-300 mb-4">
               La comunidad más grande de coleccionistas de Coca-Cola en Argentina. 
               Conectamos a entusiastas de todo el país para compartir, intercambiar y celebrar 
@@ -46,7 +46,7 @@ export default function Footer() {
         </div>
         
         <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
-          <p>&copy; 2025 Coca-Cola Collectors Argentina. Hecho con ❤️ para la comunidad coleccionista.</p>
+          <p>&copy; 2025 Coleccionistas de Coca-Cola de Argentina. Hecho con ❤️ para la comunidad coleccionista.</p>
           <p className="mt-2 text-sm">
             Esta es una página no oficial de fans y coleccionistas. Coca-Cola® es una marca registrada de The Coca-Cola Company.
           </p>
